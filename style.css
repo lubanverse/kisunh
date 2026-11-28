@@ -1,0 +1,41 @@
+.sidebar {
+    height: 100%;
+    width: 10%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+    overflow-x: hidden;
+    background-color: #0071bc;
+}
+
+.contain{
+    margin-left: 130px;
+}
+
+.datetextnav {
+    font-size: 12px;
+    margin-top: 70px;
+    font-weight: bold;
+
+
+}
+
+.textnav{
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.icon{
+    padding-top:40px;
+}
+
+.sidesompadokio{
+    font-size: 18px;
+    padding-left: 60px;
+    padding-bottom: 50px;
+}
+.bold{
+    font-weight: bold;
+}
+
